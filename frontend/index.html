@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en" class="">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BFSI Fraud Detection Dashboard | Predictive Transaction Intelligence</title>
+    <meta name="description" content="Advanced BFSI fraud detection dashboard with real-time analytics, predictive intelligence, and comprehensive transaction monitoring for banking and financial services." />
+    <meta name="author" content="Team Predictive Intelligence" />
+
+    <meta property="og:title" content="BFSI Fraud Detection Dashboard | Predictive Transaction Intelligence" />
+    <meta property="og:description" content="Advanced fraud detection dashboard with real-time analytics and predictive intelligence for banking and financial services." />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="" />
+    <meta name="twitter:image" content="" />
+    <link rel="icon" type="image/png" href="/image.png" />
+    
+    <script>
+      // Prevent flash of unstyled content - Apply theme before page renders
+      (function() {
+        try {
+          const theme = localStorage.getItem('theme') || 
+            (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+          document.documentElement.classList.add(theme);
+        } catch (e) {
+          // Storage not available, default to light theme
+          document.documentElement.classList.add('light');
+        }
+      })();
+    </script>
+
+  </head>
+
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
